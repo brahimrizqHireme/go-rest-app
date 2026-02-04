@@ -1,0 +1,24 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "CGO_ENABLED=0 go build -buildvcs=false -o ./tmp/api ./cmd/api"
+bin = "tmp/api"
+delay = 500
+exclude_dir = ["tmp", "vendor", ".github"]
+exclude_file = []
+include_ext = ["go", "mod", "sum"]
+stop_on_error = true
+kill_delay = 500
+
+[log]
+time = true
+
+[color]
+main = "cyan"
+watcher = "yellow"
+build = "green"
+runner = "magenta"
+
+[misc]
+clean_on_exit = true

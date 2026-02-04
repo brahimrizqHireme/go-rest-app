@@ -1,0 +1,47 @@
+name: Test
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+env:
+  APP_ENV: test
+  SERVER_PORT: 8080
+  SERVER_READ_TIMEOUT: 5
+  SERVER_WRITE_TIMEOUT: 10
+  DB_HOST: localhost
+  DB_PORT: 3306
+  DB_USER: admin
+  DB_PASSWORD: admin
+  DB_NAME: app_db
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.25'
+          cache: true
+          cache-dependency-path: backend/go.sum
+
+      - name: Download dependencies
+        run: go mod download
+
+      - name: Run tests
+        run: go test -v -race -coverprofile=coverage.out ./...
+        env:
+          CGO_ENABLED: 1
+

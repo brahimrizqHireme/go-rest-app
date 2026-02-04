@@ -1,0 +1,461 @@
+{
+	"info": {
+		"_postman_id": "f6673902-b8ca-4fa9-a916-5665880aaa96",
+		"name": "Pierreet Vacances (Test)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46319068"
+	},
+	"item": [
+		{
+			"name": "Residence",
+			"item": [
+				{
+					"name": "List residences",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Beach Villa Resort\",\n    \"destination\": \"Maldives\",\n    \"description\": \"Luxury beachfront villa with stunning ocean views\",\n    \"popularity_index\": 85,\n    \"price_cents\": 250000,\n    \"promo_price_cents\": 199000\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences?filters[name]=Residence&sort_by=price&per_page=1&page=1",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences"
+							],
+							"query": [
+								{
+									"key": "filters[name]",
+									"value": "Residence"
+								},
+								{
+									"key": "filters[destination]",
+									"value": "Maldives",
+									"disabled": true
+								},
+								{
+									"key": "filters[description]",
+									"value": "ocean",
+									"disabled": true
+								},
+								{
+									"key": "filters[min_price]",
+									"value": "140000",
+									"disabled": true
+								},
+								{
+									"key": "filters[max_price]",
+									"value": "1500000",
+									"disabled": true
+								},
+								{
+									"key": "filters[type]",
+									"value": "special",
+									"disabled": true
+								},
+								{
+									"key": "sort_by",
+									"value": "price"
+								},
+								{
+									"key": "per_page",
+									"value": "1"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								}
+							]
+						},
+						"description": "Generated from cURL: curl --location 'http://localhost:8080/api/v1/residences' \\\n--header 'Content-Type: application/json' \\\n--data '{\n    \"name\": \"Beach Villa Resort\",\n    \"destination\": \"Maldives\",\n    \"description\": \"Luxury beachfront villa with stunning ocean views\",\n    \"popularity_index\": 85,\n    \"price_cents\": 250000,\n    \"promo_price_cents\": 199000\n}'"
+					},
+					"response": []
+				},
+				{
+					"name": "Create residence",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Second test\",\n    \"destination\": \"Maldives\",\n    \"description\": \"Luxury beachfront villa with stunning ocean views\",\n    \"popularity\": 10,\n    \"price\": 10000,\n    \"promo_price\": 199000\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences"
+							]
+						},
+						"description": "Generated from cURL: curl --location 'http://localhost:8080/api/v1/residences' \\\n--header 'Content-Type: application/json' \\\n--data '{\n    \"name\": \"Beach Villa Resort\",\n    \"destination\": \"Maldives\",\n    \"description\": \"Luxury beachfront villa with stunning ocean views\",\n    \"popularity_index\": 85,\n    \"price_cents\": 250000,\n    \"promo_price_cents\": 199000\n}'"
+					},
+					"response": []
+				},
+				{
+					"name": "Get residence",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Beach Villa Resort\",\n    \"destination\": \"Maldives\",\n    \"description\": \"Luxury beachfront villa with stunning ocean views\",\n    \"popularity_index\": 85,\n    \"price_cents\": 250000,\n    \"promo_price_cents\": 199000\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences/a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences",
+								"a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Residence",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Updated Residence Name\",\n    \"price\": 20000,\n    \"popularity\": 20\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences/1fc350e9-8a97-4545-a7d1-a86be5d0631d",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences",
+								"1fc350e9-8a97-4545-a7d1-a86be5d0631d"
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT http://localhost:8080/api/v1/residences/{id} \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"name\": \"Updated Residence Name\",\n    \"price\": 200\n  }'"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete residence",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Beach Villa Resort\",\n    \"destination\": \"Maldives\",\n    \"description\": \"Luxury beachfront villa with stunning ocean views\",\n    \"popularity_index\": 85,\n    \"price_cents\": 250000,\n    \"promo_price_cents\": 199000\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences/0bc4673b-5dc2-46fe-87ec-4edb757cc399",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences",
+								"0bc4673b-5dc2-46fe-87ec-4edb757cc399"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Accommodation",
+			"item": [
+				{
+					"name": "Create Accommodation",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"type\": \"special\",\n    \"name\": \"Ocean View test\",\n    \"stock\": 5,\n    \"max_capacity\": 6,\n    \"rooms\": 3,\n    \"bathrooms\": 2,\n    \"surface\": 50,\n    \"beds\": 4,\n    \"has_mountain_view\" : true,\n    \"has_wifi\": true,\n    \"options\": {\n        \"has_kitchen\": true,\n        \"has_balcony\": true,\n        \"check_in_time\": \"15:00\",\n        \"check_out_time\": \"11:00\"\n    },\n    \"photos\": [\n        \"https://test.com/image/image-1.jpg\",\n        \"https://image.com/image/image-2.jpg\",\n        \"https://image.com/image/image-3.jpg\"\n    ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences/a79423e1-20f4-43ed-b14d-668298264ae3/accommodations",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences",
+								"a79423e1-20f4-43ed-b14d-668298264ae3",
+								"accommodations"
+							]
+						},
+						"description": "Generated from cURL: curl -X POST 'http://localhost:8080/api/v1/residences/{residenceId}/accommodations' \\\n-H 'Content-Type: application/json' \\\n-d '{\n    \"type\": \"villa\",\n    \"name\": \"Ocean View Villa\",\n    \"stock\": 5,\n    \"max_capacity\": 6,\n    \"rooms\": 3,\n    \"bathrooms\": 2,\n    \"beds\": 4,\n    \"has_wifi\": true,\n    \"has_pool\": true,\n    \"options\": {\n        \"has_kitchen\": true,\n        \"has_balcony\": true,\n        \"check_in_time\": \"15:00\",\n        \"check_out_time\": \"11:00\"\n    }\n}'"
+					},
+					"response": []
+				},
+				{
+					"name": "List accommodations by residence",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Beach Villa test\",\n    \"destination\": \"Maldives\",\n    \"description\": \"Luxury beachfront villa with stunning ocean views\",\n    \"popularity\": 85,\n    \"price\": 150000,\n    \"promo_price\": 199000\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences/a79423e1-20f4-43ed-b14d-668298264ae3/accommodations?filters[type]=special&per_page=1&page=1&filters[min_capacity]=1",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences",
+								"a79423e1-20f4-43ed-b14d-668298264ae3",
+								"accommodations"
+							],
+							"query": [
+								{
+									"key": "filters[type]",
+									"value": "special"
+								},
+								{
+									"key": "per_page",
+									"value": "1"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "filters[min_capacity]",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get accommodation by residence",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Beach Villa test\",\n    \"destination\": \"Maldives\",\n    \"description\": \"Luxury beachfront villa with stunning ocean views\",\n    \"popularity\": 85,\n    \"price\": 150000,\n    \"promo_price\": 199000\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences/378d2741-4cba-4b56-ac1b-01d5c8e6df96/accommodations/29ad6c91-4dec-45cf-8ac8-094af9a53b58",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences",
+								"378d2741-4cba-4b56-ac1b-01d5c8e6df96",
+								"accommodations",
+								"29ad6c91-4dec-45cf-8ac8-094af9a53b58"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update accommodation",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Updated Cottage Name\",\n    \"type\": \"cottage\",\n    \"max_capacity\": 8,\n    \"stock\": 5,\n    \"rooms\": 3,\n    \"bathrooms\": 2,\n    \"beds\": 4,\n    \"has_wifi\": true,\n    \"has_parking\": true,\n    \"has_pool\": false,\n    \"pet_friendly\": true,\n    \"options\": {\n      \"has_kitchen\": true,\n      \"has_tv\": true,\n      \"has_balcony\": true,\n      \"check_in_time\": \"14:00\",\n      \"check_out_time\": \"11:00\"\n    }\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences/378d2741-4cba-4b56-ac1b-01d5c8e6df96/accommodations/29ad6c91-4dec-45cf-8ac8-094af9a53b58",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences",
+								"378d2741-4cba-4b56-ac1b-01d5c8e6df96",
+								"accommodations",
+								"29ad6c91-4dec-45cf-8ac8-094af9a53b58"
+							]
+						},
+						"description": "Generated from cURL: curl -X PUT \"http://localhost:8080/api/v1/residences/{residenceId}/accommodations/{id}\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"name\": \"Updated Cottage Name\",\n    \"type\": \"special\",\n    \"max_capacity\": 8,\n    \"stock\": 5,\n    \"rooms\": 3,\n    \"bathrooms\": 2,\n    \"beds\": 4,\n    \"has_wifi\": true,\n    \"has_parking\": true,\n    \"has_pool\": false,\n    \"pet_friendly\": true,\n    \"options\": {\n      \"has_kitchen\": true,\n      \"has_tv\": true,\n      \"has_balcony\": true,\n      \"check_in_time\": \"14:00\",\n      \"check_out_time\": \"11:00\"\n    }\n  }'"
+					},
+					"response": []
+				},
+				{
+					"name": "Delete accommodation",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{API_URL}}/api/v1/residences/1fc350e9-8a97-4545-a7d1-a86be5d0631d/accommodations/0ec63880-62e4-48df-a28b-e82eefb6fcf0",
+							"host": [
+								"{{API_URL}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"residences",
+								"1fc350e9-8a97-4545-a7d1-a86be5d0631d",
+								"accommodations",
+								"0ec63880-62e4-48df-a28b-e82eefb6fcf0"
+							]
+						},
+						"description": "Generated from cURL: curl -X DELETE \"http://localhost:8080/api/v1/residences/{residenceId}/accommodations/{id}\""
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

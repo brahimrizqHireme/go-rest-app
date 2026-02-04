@@ -1,0 +1,82 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111111",
+    "accommodation_id": "f6a7b8c9-d0e1-4f2a-3b4c-5d6e7f8a9b0c",
+    "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800"
+  },
+  {
+    "id": "22222222-2222-4222-8222-222222222222",
+    "accommodation_id": "f6a7b8c9-d0e1-4f2a-3b4c-5d6e7f8a9b0c",
+    "url": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800"
+  },
+  {
+    "id": "33333333-3333-4333-8333-333333333333",
+    "accommodation_id": "a7b8c9d0-e1f2-4a3b-4c5d-6e7f8a9b0c1d",
+    "url": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=800"
+  },
+  {
+    "id": "44444444-4444-4444-8444-444444444444",
+    "accommodation_id": "a7b8c9d0-e1f2-4a3b-4c5d-6e7f8a9b0c1d",
+    "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=800"
+  },
+  {
+    "id": "55555555-5555-4555-8555-555555555555",
+    "accommodation_id": "a7b8c9d0-e1f2-4a3b-4c5d-6e7f8a9b0c1d",
+    "url": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800"
+  },
+  {
+    "id": "66666666-6666-4666-8666-666666666666",
+    "accommodation_id": "b8c9d0e1-f2a3-4b4c-5d6e-7f8a9b0c1d2e",
+    "url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800"
+  },
+  {
+    "id": "77777777-7777-4777-8777-777777777777",
+    "accommodation_id": "b8c9d0e1-f2a3-4b4c-5d6e-7f8a9b0c1d2e",
+    "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800"
+  },
+  {
+    "id": "88888888-8888-4888-8888-888888888888",
+    "accommodation_id": "c9d0e1f2-a3b4-4c5d-6e7f-8a9b0c1d2e3f",
+    "url": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=800"
+  },
+  {
+    "id": "99999999-9999-4999-8999-999999999999",
+    "accommodation_id": "c9d0e1f2-a3b4-4c5d-6e7f-8a9b0c1d2e3f",
+    "url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800"
+  },
+  {
+    "id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+    "accommodation_id": "c9d0e1f2-a3b4-4c5d-6e7f-8a9b0c1d2e3f",
+    "url": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800"
+  },
+  {
+    "id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+    "accommodation_id": "d0e1f2a3-b4c5-4d6e-7f8a-9b0c1d2e3f4a",
+    "url": "https://images.unsplash.com/photo-1505916349660-8d91a99c3e23?w=800"
+  },
+  {
+    "id": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+    "accommodation_id": "d0e1f2a3-b4c5-4d6e-7f8a-9b0c1d2e3f4a",
+    "url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"
+  },
+  {
+    "id": "dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+    "accommodation_id": "e1f2a3b4-c5d6-4e7f-8a9b-0c1d2e3f4a5b",
+    "url": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=800"
+  },
+  {
+    "id": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee",
+    "accommodation_id": "e1f2a3b4-c5d6-4e7f-8a9b-0c1d2e3f4a5b",
+    "url": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800"
+  },
+  {
+    "id": "ffffffff-ffff-4fff-8fff-ffffffffffff",
+    "accommodation_id": "f2a3b4c5-d6e7-4f8a-9b0c-1d2e3f4a5b6c",
+    "url": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=800"
+  },
+  {
+    "id": "01234567-89ab-4cde-8f01-23456789abcd",
+    "accommodation_id": "f2a3b4c5-d6e7-4f8a-9b0c-1d2e3f4a5b6c",
+    "url": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800"
+  }
+]

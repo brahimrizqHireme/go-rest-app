@@ -1,0 +1,52 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+    "name": "Alpine Mountain Retreat",
+    "destination": "Chamonix, France",
+    "description": "A stunning mountain retreat with breathtaking views of Mont Blanc. Perfect for skiing in winter and hiking in summer.",
+    "popularity": 95,
+    "price": 250,
+    "promo_price": 199,
+    "status": "active"
+  },
+  {
+    "id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+    "name": "Coastal Paradise Haven",
+    "destination": "Nice, France",
+    "description": "Luxurious beachfront property on the French Riviera. Enjoy the Mediterranean sun and crystal-clear waters.",
+    "popularity": 88,
+    "price": 320,
+    "promo_price": null,
+    "status": "active"
+  },
+  {
+    "id": "c3d4e5f6-a7b8-4c9d-0e1f-2a3b4c5d6e7f",
+    "name": "Provence Countryside Villa",
+    "destination": "Aix-en-Provence, France",
+    "description": "A charming villa surrounded by lavender fields and vineyards. Experience the authentic Provençal lifestyle.",
+    "popularity": 76,
+    "price": 180,
+    "promo_price": 150,
+    "status": "active"
+  },
+  {
+    "id": "d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f8a",
+    "name": "Parisian City Loft",
+    "destination": "Paris, France",
+    "description": "Modern loft in the heart of Paris, walking distance to major attractions. Perfect for city explorers.",
+    "popularity": 92,
+    "price": 280,
+    "promo_price": null,
+    "status": "active"
+  },
+  {
+    "id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+    "name": "Lake Annecy Retreat",
+    "destination": "Annecy, France",
+    "description": "Peaceful lakeside property with private dock. Ideal for water sports and nature lovers.",
+    "popularity": 70,
+    "price": 200,
+    "promo_price": 175,
+    "status": "inactive"
+  }
+]
