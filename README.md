@@ -5,6 +5,7 @@ A Go REST API with MySQL database, containerized with Docker.
 ## Project Structure
 
 ```
+├── .github/              # Github action pipelines
 ├── backend/              # Go backend application
 │   ├── cmd/api/          # Application entrypoint
 │   ├── internal/         # Internal packages
@@ -55,6 +56,9 @@ make down
 
 # Stop and remove volumes
 make clean
+
+# Run test
+make test
 ```
 
 #### Using Docker Compose Directly
