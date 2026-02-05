@@ -30,6 +30,5 @@ backend/.env.*.local
 
 *.log
 backend/logs/
-
-api
+/api-v2/
 *.out

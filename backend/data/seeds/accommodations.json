@@ -2,7 +2,7 @@
   {
     "id": "f6a7b8c9-d0e1-4f2a-3b4c-5d6e7f8a9b0c",
     "residence_id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
-    "type": "studio",
+    "type": "special",
     "name": "Cozy Mountain Studio",
     "stock": 5,
     "max_capacity": 2,
@@ -13,6 +13,8 @@
     "has_parking": true,
     "has_pool": false,
     "pet_friendly": false,
+    "has_mountain_view" : false,
+    "surface": 35,
     "options": {
       "has_kitchen": true,
       "has_dishwasher": false,
@@ -32,7 +34,7 @@
   {
     "id": "a7b8c9d0-e1f2-4a3b-4c5d-6e7f8a9b0c1d",
     "residence_id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
-    "type": "chalet",
+    "type": "special",
     "name": "Family Mountain Chalet",
     "stock": 3,
     "max_capacity": 6,
@@ -43,6 +45,8 @@
     "has_parking": true,
     "has_pool": false,
     "pet_friendly": true,
+     "has_mountain_view" : false,
+    "surface": 150,
     "options": {
       "has_kitchen": true,
       "has_dishwasher": true,
@@ -62,7 +66,7 @@
   {
     "id": "b8c9d0e1-f2a3-4b4c-5d6e-7f8a9b0c1d2e",
     "residence_id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
-    "type": "suite",
+    "type": "cottage",
     "name": "Ocean View Suite",
     "stock": 8,
     "max_capacity": 4,
@@ -73,6 +77,8 @@
     "has_parking": true,
     "has_pool": true,
     "pet_friendly": false,
+     "has_mountain_view" : false,
+    "surface": 366,
     "options": {
       "has_kitchen": true,
       "has_dishwasher": true,
@@ -92,7 +98,7 @@
   {
     "id": "c9d0e1f2-a3b4-4c5d-6e7f-8a9b0c1d2e3f",
     "residence_id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
-    "type": "penthouse",
+    "type": "cottage",
     "name": "Luxury Beach Penthouse",
     "stock": 2,
     "max_capacity": 8,
@@ -103,6 +109,8 @@
     "has_parking": true,
     "has_pool": true,
     "pet_friendly": false,
+     "has_mountain_view" : true,
+    "surface": 98,
     "options": {
       "has_kitchen": true,
       "has_dishwasher": true,
@@ -133,6 +141,8 @@
     "has_parking": true,
     "has_pool": true,
     "pet_friendly": true,
+     "has_mountain_view" : false,
+    "surface": 390,
     "options": {
       "has_kitchen": true,
       "has_dishwasher": true,
@@ -152,7 +162,7 @@
   {
     "id": "e1f2a3b4-c5d6-4e7f-8a9b-0c1d2e3f4a5b",
     "residence_id": "d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f8a",
-    "type": "loft",
+    "type": "special",
     "name": "Montmartre Artist Loft",
     "stock": 6,
     "max_capacity": 3,
@@ -163,6 +173,8 @@
     "has_parking": false,
     "has_pool": false,
     "pet_friendly": false,
+     "has_mountain_view" : false,
+    "surface": 189,
     "options": {
       "has_kitchen": true,
       "has_dishwasher": false,
@@ -182,7 +194,7 @@
   {
     "id": "f2a3b4c5-d6e7-4f8a-9b0c-1d2e3f4a5b6c",
     "residence_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
-    "type": "cabin",
+    "type": "cottage",
     "name": "Lakeside Cabin",
     "stock": 3,
     "max_capacity": 5,
@@ -193,6 +205,8 @@
     "has_parking": true,
     "has_pool": false,
     "pet_friendly": true,
+     "has_mountain_view" : true,
+    "surface": 1580,
     "options": {
       "has_kitchen": true,
       "has_dishwasher": false,
